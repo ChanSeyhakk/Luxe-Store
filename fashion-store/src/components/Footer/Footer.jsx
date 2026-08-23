@@ -83,7 +83,7 @@ export default function Footer() {
         ))}
       </div>
       <div className="container-x mt-12 pt-6 border-t border-brand-gray-200 dark:border-brand-gray-800 text-center text-xs text-brand-gray-400 font-body">
-        © {new Date().getFullYear()} LUXE Fashion Store. All rights reserved.
+        © {new Date().getFullYear()} LUXE Fashion Store For Everyone Who loves style. All rights reserved.
       </div>
     </footer>
   );
